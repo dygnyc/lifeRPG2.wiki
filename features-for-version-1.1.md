@@ -7,3 +7,6 @@
 > work
 >
 > shopping
+
+* fix
+> shopping text grammar
